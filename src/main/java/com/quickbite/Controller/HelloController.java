@@ -12,5 +12,10 @@ public class HelloController {
 		return "Hello world--";
 	}
 	
+	@GetMapping("/page")
+	public String getnewpage() {
+		return "hello dev created new page";
+	}
+	
 
 }
